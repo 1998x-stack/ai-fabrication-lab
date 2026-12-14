@@ -1,0 +1,17 @@
+{
+  "url": "https://www.creality.com/products/creality-ender-3-v3-ke",
+  "fetched_at": "2026-12-14T11:11:49+00:00",
+  "http_status": 200,
+  "sha256": "a334a79ffdd6d83d719a56772177dc6248a5ea91935fe79b86ddba32f3752363",
+  "bytes": 2809581,
+  "title": "Ender-3 V3 KE 3D Printer | Creality Official",
+  "offers": [
+    {
+      "name": "Ender-3 V3 KE",
+      "price": 279.0,
+      "currency": "USD"
+    }
+  ],
+  "snippets": [],
+  "blocked_reason": ""
+}

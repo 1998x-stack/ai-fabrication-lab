@@ -1,0 +1,47 @@
+{
+  "url": "https://us.store.bambulab.com/products/p1s",
+  "fetched_at": "2026-12-14T11:11:07+00:00",
+  "http_status": 200,
+  "sha256": "c4b17222dbf3cd4d16d9ce66d5baacc69af8b258a07b324bc54516fdb4654ca6",
+  "bytes": 1456647,
+  "title": "Buy Bambu Lab P1S: High-Speed Enclosed 3D Printer | Bambu Lab US Store",
+  "offers": [
+    {
+      "name": "Bambu Lab P1S 3D Printer - P1S",
+      "price": 349.0,
+      "currency": "USD"
+    },
+    {
+      "name": "",
+      "price": 399.0,
+      "currency": "USD"
+    },
+    {
+      "name": "Bambu Lab P1S 3D Printer - P1S AMS Combo",
+      "price": 479.0,
+      "currency": "USD"
+    },
+    {
+      "name": "",
+      "price": 549.0,
+      "currency": "USD"
+    },
+    {
+      "name": "Bambu Lab P1S 3D Printer - P1S AMS 2 Pro Combo",
+      "price": 509.0,
+      "currency": "USD"
+    },
+    {
+      "name": "",
+      "price": 579.0,
+      "currency": "USD"
+    }
+  ],
+  "snippets": [
+    "Comparison P1P P1S Build Volume(WxDxH) 256 x 256 x 256 mm&sup3;* Shell Open frame (Printable Modplates Available) Enclosed (Plastic & Glass) Hot End All-Metal Nozzle 0.4 mm Stainless Steel Included Max Hot End Temperature 300 ℃ Nozzle Diameter 0.4 mm (Include",
+    "Out Sensor Yes Physical Dimensions P1P：386 * 389 * 458 mm&sup3;, Package size 485 &times; 480 &times; 528 mm&sup3;, Net weight 9.65kg, Gross weight 14.30 kg P1S： 389 * 389 * 458 mm&sup3;, Package size 485 &times; 480 &times; 530 mm&sup3;, Net weight 12.95kg,",
+    "ight 9.65kg, Gross weight 14.30 kg P1S： 389 * 389 * 458 mm&sup3;, Package size 485 &times; 480 &times; 530 mm&sup3;, Net weight 12.95kg, Gross weight 17.60 kg P1S Combo：Package size 485 &times; 480 &times; 585 mm&sup3;, Gross weight (AMS included) 21.60 kg P1S",
+    "earn more Parameters Comparison P1P P1S Build Volume(WxDxH) 256 x 256 x 256 mm&sup3;* Shell Open frame (Printable Modplates Available) Enclosed (Plastic & Glass) Hot End All-Metal Nozzle 0.4 mm Stainless Steel Included Max Hot End Temperature 300 ℃ Nozzle Diam"
+  ],
+  "blocked_reason": ""
+}

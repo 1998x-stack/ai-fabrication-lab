@@ -1,0 +1,35 @@
+{
+  "url": "https://us.store.bambulab.com/products/x2d",
+  "fetched_at": "2026-12-14T11:11:58+00:00",
+  "http_status": 200,
+  "sha256": "25a598ea7862404985c7a42bf2f987e7fd0475b6edd401c56b297bf29d8ec6ee",
+  "bytes": 1600573,
+  "title": "Buy Bambu Lab X2D: Affordable Dual-Nozzle 3D Printer | Bambu Lab US Store",
+  "offers": [
+    {
+      "name": "Bambu Lab X2D - X2D",
+      "price": 599.0,
+      "currency": "USD"
+    },
+    {
+      "name": "",
+      "price": 649.0,
+      "currency": "USD"
+    },
+    {
+      "name": "Bambu Lab X2D - X2D AMS Combo",
+      "price": 799.0,
+      "currency": "USD"
+    },
+    {
+      "name": "",
+      "price": 899.0,
+      "currency": "USD"
+    }
+  ],
+  "snippets": [
+    "xtruder Full Filament Path AI Detection 256 x 256 x 260 mm3 Print Volume Voltage Range: 100 120 V To connect more than two AMS (including AMS 2 Pro, AMS HT), a 4-in-1 PTFE Adapter (FAZ013-N) is needed * Cybersecurity compliant with EU RED Article 3.3(d)(e) and",
+    "t Path AI Detection 256 x 256 x 260 mm3 Print Volume Voltage Range: 100 120 V To connect more than two AMS (including AMS 2 Pro, AMS HT), a 4-in-1 PTFE Adapter (FAZ013-N) is needed * Cybersecurity compliant with EU RED Article 3.3(d)(e) and ETSI EN 303 645 V2."
+  ],
+  "blocked_reason": ""
+}

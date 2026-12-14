@@ -1,0 +1,22 @@
+{
+  "url": "https://www.prusa3d.com/en/product/core-one-ultimate-edition-kit-2/",
+  "fetched_at": "2026-12-14T11:11:17+00:00",
+  "http_status": 200,
+  "sha256": "f4076532f275d35a41cc8121f2f0278ff6c9636d531bf070632a09f3277c8e01",
+  "bytes": 791199,
+  "title": "CORE One+ (Gen 2) Ultimate Edition Assembly kit | Original Prusa 3D printers directly from Josef Prusa",
+  "offers": [
+    {
+      "name": "",
+      "price": 9750.0,
+      "currency": "CNY"
+    }
+  ],
+  "snippets": [
+    "and maximum print quality with a large 250×220×270mm print area. And there are plenty of clever design choices, e.g., an all-steel exoskeleton frame for maximum firmness and robustness. You’ll be ready to print your first model in minutes thanks to intuitive",
+    "al Parameters Measurements Build Volume 250 x 220 x 270 mm | 9.8 x 8.6 x 10.6 in Filament diameter 1.75 mm Layer height 0.05-0.30 mm Printer dimensions 22,5 kg, 415×444×555 mm; 16.3×17.5×21.8 in (X×Y×Z) Electronics Mainboard Custom 32-bit xBuddy electronics wi",
+    ".05-0.30 mm Printer dimensions 22,5 kg, 415×444×555 mm; 16.3×17.5×21.8 in (X×Y×Z) Electronics Mainboard Custom 32-bit xBuddy electronics with STM32 Stepper Drivers Trinamic 2130 Stepper motors Precise 0.9° X,Y stepper motors (prevents VFA) Extruder Extruder Ne",
+    "usa MK4S Original Prusa XL Build volume 250 x 220 x 270 mm | 9.8 x 8.6 x 10.6 in 250 x 210 x 220 mm | 9.84 x 8.3 x 8.6 in 360 x 360 x 360 mm | 14.17 x 14.17 x 14.17 in Frame All-steel exoskeleton Aluminium extrusions and frame Aluminium extrusions and steel sh"
+  ],
+  "blocked_reason": ""
+}

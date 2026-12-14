@@ -1,0 +1,22 @@
+{
+  "url": "https://www.prusa3d.com/en/product/original-prusa-mk4s-kit/",
+  "fetched_at": "2026-12-14T11:11:12+00:00",
+  "http_status": 200,
+  "sha256": "369c6e1f93b9e19df9481e5057f5fe7e296976d9d8c286b3b744e4b791ec4a1d",
+  "bytes": 845239,
+  "title": "Original Prusa MK4S 3D Printer kit | Original Prusa 3D printers directly from Josef Prusa",
+  "offers": [
+    {
+      "name": "",
+      "price": 4950.0,
+      "currency": "CNY"
+    }
+  ],
+  "snippets": [
+    "al Parameters Measurements Build Volume 250 x 210 x 220 mm | 9.84 x 8.3 x 8.6 in Filament diameter 1.75 mm Layer height 0.05-0.30 mm Printer dimensions (without spool) 7 kg, 500×550×400 mm; 19.6×21.6×15.7 in (X×Y×Z) Electronics Mainboard Custom 32-bit xBuddy e",
+    "rinter dimensions (without spool) 7 kg, 500×550×400 mm; 19.6×21.6×15.7 in (X×Y×Z) Electronics Mainboard Custom 32-bit xBuddy electronics with STM32 Stepper Drivers Trinamic 2130 Stepper motors Precise 0.9° X,Y stepper motors (prevents VFA) Extruder Extruder Ne",
+    "CORE One Original Prusa XL Build volume 250 x 210 x 220 mm | 9.84 x 8.3 x 8.6 in 250 x 220 x 270 mm | 9.8 x 8.6 x 10.6 in 360 x 360 x 360 mm | 14.17 x 14.17 x 14.17 in Frame Aluminium extrusions and frame All-steel exoskeleton Aluminium extrusions and steel sh",
+    "50 x 210 x 220 mm | 9.84 x 8.3 x 8.6 in 250 x 220 x 270 mm | 9.8 x 8.6 x 10.6 in 360 x 360 x 360 mm | 14.17 x 14.17 x 14.17 in Frame Aluminium extrusions and frame All-steel exoskeleton Aluminium extrusions and steel sheets Printer variants Assembled or kit As"
+  ],
+  "blocked_reason": ""
+}

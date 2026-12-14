@@ -1,0 +1,11 @@
+{
+  "url": "https://www.printables.com/",
+  "fetched_at": "2026-12-14T11:11:52+00:00",
+  "http_status": 0,
+  "sha256": "",
+  "bytes": 0,
+  "title": "",
+  "offers": [],
+  "snippets": [],
+  "blocked_reason": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
+}
