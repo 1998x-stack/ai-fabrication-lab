@@ -47,9 +47,11 @@ Evidence and caveats per row:
 - Prusa prices were served in CNY. Whether that CNY price includes VAT, import
   duty or China delivery is **unknown**; the page did not state it in the
   captured text.
-- QIDI could not be sampled: `qidi3d.com/products/qidi-plus4` returned HTTP 429
-  on every attempt (three attempts across the session, ~20 s apart), and the
-  QIDI storefront's product JSON was likewise rate limited. QIDI therefore has
+- QIDI could not be sampled: every request to the QIDI product surfaces
+  returned HTTP 429 (seven requests across the session: three product pages, the
+  storefront `products.json`, a product URL check, and two capture attempts).
+  The storefront homepage itself answered, so this is rate limiting rather than
+  a network failure. QIDI therefore has
   **no evidence** in this ledger and must not be ranked. The earlier assumption
   that QIDI is comparable on price is unsupported until a capture succeeds.
 

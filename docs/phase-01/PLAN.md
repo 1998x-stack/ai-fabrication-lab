@@ -8,7 +8,7 @@ Establish a safe, code-first CAD-to-print loop. Focus PLA, non-load-bearing educ
 |---|---|---|---|
 | P1-01 | Compare A1/P1S/P2S/X2D/P3C, Creality, Prusa, QIDI, total cost and workspace | `RESEARCH-HARDWARE.md` + 17 dated captures | listings captured; CNY Bambu and QIDI blocked; owner decision pending |
 | P1-02 | Verify macOS environment (Intel/ARM, Python wheel, Codex actual model) | local version output, lockfile | DONE: arm64, Python 3.12.15, build123d 0.14.0, 158 pinned packages; Codex model not observable |
-| P1-03 | Build 20 mm calibration cube and fit coupon | source, STEP/STL, test logs | DONE (digital): cube, 4-clearance coupon, 75 tests, manifests with hashes |
+| P1-03 | Build 20 mm calibration cube and fit coupon | source, STEP/STL, test logs | DONE (digital): cube, 4-clearance coupon, 83 tests, manifests with hashes |
 | P1-04 | Review slice profile, estimate grams/time and support | screenshot, printer/filament/profile versions | BLOCKED: no slicer installed, no machine chosen |
 | P1-05 | Print coupon, measure X/Y/Z and fit gaps | photos, measurements, failures | BLOCKED: hardware; protocol in `experiments/E01-clearance-coupon/` |
 | P1-06 | Design first conic-section teaching prototype | products/mathematics/conic-sections/SPEC.md | DONE (design + maths): 37 tests, STEP/STL, manifest; print BLOCKED |

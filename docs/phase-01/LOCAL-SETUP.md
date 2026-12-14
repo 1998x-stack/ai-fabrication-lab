@@ -29,7 +29,7 @@ and was not observed in this run. Do not assume a model identifier.
 ```sh
 uv sync --python 3.12          # resolves uv.lock, installs build123d/trimesh/pytest
 uv lock                        # after editing pyproject.toml
-uv run python -m pytest        # 75 tests
+uv run python -m pytest        # 83 tests
 ```
 
 Console entry points (installed as a package, `[tool.uv]`-free hatchling build):
@@ -71,7 +71,7 @@ geometry, trimesh does the mesh checks).
 
 ```sh
 $ uv run python -m pytest
-75 passed in 9.49s
+83 passed in 9.34s          # one observed run; wall time varies a few seconds
 
 $ uv run fablab-conic --out build/math-001
           cone:    18968.4 mm3  extents [72.282032, 72.282032, 120.0]

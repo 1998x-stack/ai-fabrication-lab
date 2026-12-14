@@ -4,7 +4,7 @@
 
 **状态：Phase 01 / Foundation — 数字部分已交付，物理部分仍阻塞（2026-12-14）。**
 已交付：可复现的 CAD 工具链（build123d 0.14.0 / OCCT 8.0.1.1 / trimesh 4.12.2）、
-75 项通过的测试、真实的 STEP/STL 产物（校准立方体、公差试件、MATH-001 圆锥曲线教具）、
+83 项通过的测试、真实的 STEP/STL 产物（校准立方体、公差试件、MATH-001 圆锥曲线教具）、
 带时间戳与哈希的采购证据。
 未完成：**没有购买设备、没有安装切片软件、没有切片审核、没有实物打印、没有测量、没有任何平台数据。**
 逐条状态见 [`docs/phase-01/STATUS.md`](docs/phase-01/STATUS.md)。
@@ -25,7 +25,7 @@
 
 ```sh
 uv sync --python 3.12
-uv run python -m pytest            # 75 passed
+uv run python -m pytest            # 83 passed
 uv run fablab-calibration --size 20
 uv run fablab-coupon --out build/coupon
 uv run fablab-conic --out build/math-001
